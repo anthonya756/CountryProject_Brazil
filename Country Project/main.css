@@ -1,0 +1,33 @@
+body{
+  background-color:forestgreen;
+  font-family:Arial;
+}
+
+#banner{
+  color:yellow;
+  font-style: Arial;
+  text-align:center;
+}
+.container{
+  display:flex;
+}
+
+.center{
+  justify-content: center;
+  align-items:center;
+}
+
+nav a{
+  flex:1;
+  text-align:center;
+  padding:10px;
+  transition:0.5s
+}
+
+nav a:hover{
+    flex:1;
+    background-color:blue;
+    color:white;
+    transition:0.5s;
+}
+
